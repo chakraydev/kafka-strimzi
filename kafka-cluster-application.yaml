@@ -6,8 +6,8 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/your-org/kafka-gitops-config.git
-    targetRevision: main
+    repoURL: https://github.com/chakraydev/kafka-strimzi.git
+    targetRevision: master
     path: kafka-cluster
   destination:
     server: https://kubernetes.default.svc
